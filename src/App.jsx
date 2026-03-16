@@ -1,7 +1,6 @@
 import { Routes, Route, useNavigate } from "react-router-dom";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
-import Layout from "./layout/layout";
 import secureLocalStorage from "react-secure-storage";
 import { useEffect } from "react";
 import NotFound from "./pages/NotFound";
@@ -19,6 +18,7 @@ import SocialLink from "./pages/SocialLink";
 import Coupon from "./pages/Coupon";
 import AuditLogs from "./pages/Audit";
 import Contact from "./pages/Contact";
+import Layout from "./layout/Layout";
 
 const App = () => {
   document.title = "Dashboard | NepalHaat";
